@@ -121,7 +121,7 @@ def main():
             esito.append(("DA VERIFICARE", nome, "nessuna data riconoscibile nel nome")); continue
         if giorni and max(giorni) < da:
             esito.append(("troppo vecchio", nome, "udienza prima di %s" % da)); continue
-        if mese and fine_mese(mese) < da:
+        if mese and fine_mese(mese) + datetime.timedelta(days=7) < oggi:
             esito.append(("troppo vecchio", nome, "mese %s" % mese)); continue
         cand = riconosci(nome, assegna.get(nome))
         if not cand and not mese:

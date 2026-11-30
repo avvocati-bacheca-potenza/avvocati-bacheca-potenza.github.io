@@ -25,6 +25,7 @@ import urllib.request
 SITO = "https://www.ordineavvocatipotenza.it"
 FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "data", "udienze.json")
 GIORNI_FUTURO = 180      # udienze fino a sei mesi avanti
+GIORNI_MENSILI = 7        # i documenti mensili restano 7 giorni dopo la fine del mese
 PAUSA = 0.3              # secondi tra una pagina e l'altra, per non pesare sul sito
 TEMPO_MASSIMO = 420      # secondi: se il sito è lento ci si ferma e si tengono i dati già noti
 
@@ -154,7 +155,8 @@ def pota_locali():
             return d["data"] >= da
         anno, mese = int(d["mese"][:4]), int(d["mese"][5:])
         fine = datetime.date(anno + (mese == 12), mese % 12 + 1, 1) - datetime.timedelta(days=1)
-        return fine.isoformat() >= da
+        # i documenti mensili restano fino a 7 giorni dopo la fine del mese
+        return (fine + datetime.timedelta(days=GIORNI_MENSILI)) >= oggi
 
     with open(FILE_LOCALI, encoding="utf-8") as f:
         registro = json.load(f)

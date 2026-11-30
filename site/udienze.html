@@ -100,6 +100,8 @@ const gruppoUfficio = u => /^Giudice di pace/.test(u) ? "Giudici di pace" : /GIP
 
 // Il badge «Nuovo» compare solo nei primi 3 giorni dalla pubblicazione del documento.
 const GIORNI_NUOVO = 3;
+// I documenti mensili (es. turni di convalida) restano 7 giorni dopo la fine del mese.
+const GIORNI_MENSILI = 7;
 
 let tutte = [], mensili = [], tipo = "penale", ufficio = "";
 const fineMese = m => { const [a, me] = m.split("-").map(Number); return new Date(Date.UTC(a, me, 0)).toISOString().slice(0, 10); };
@@ -125,7 +127,7 @@ function rigaHtml(d) {
 
 // Documenti validi per un intero mese (es. i turni di convalida), non legati a una giornata.
 function mostraMensili() {
-  const box = $("#mensili"), lista = mensili.filter(d => inTipo(d, tipo) && fineMese(d.mese) >= inizioFinestra());
+  const box = $("#mensili"), lista = mensili.filter(d => inTipo(d, tipo) && piuGiorni(fineMese(d.mese), GIORNI_MENSILI) >= oggi());
   box.hidden = !lista.length;
   box.innerHTML = lista.length ? `<h2 class="com-titolo">Documenti del mese</h2><ul class="com-lista">` + lista.map(d => {
     const nome = maiuscola(new Date(d.mese + "-01T00:00:00").toLocaleDateString("it-IT", {month: "long"}));
