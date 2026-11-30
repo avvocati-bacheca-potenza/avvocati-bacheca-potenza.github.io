@@ -1,5 +1,5 @@
 {
-  "dal": "2026-09-30",
+  "dal": "2026-10-01",
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
     {
@@ -191,21 +191,6 @@
       ],
       "rilevato_il": "2026-10-02T12:00:00Z",
       "tipo": "udienze"
-    },
-    {
-      "link": "https://www.ordineavvocatipotenza.it/polizza-sanitaria-base-grandi-interventi-chirurgici-e-gravi-eventi-morbosi-e-polizza-sanitaria",
-      "titolo": "POLIZZA SANITARIA BASE PER GRANDI INTERVENTI CHIRURGICI E GRAVI EVENTI MORBOSI E POLIZZA SANITARIA INTEGRATIVA – ANNUALITÀ 1/10/2026 – 30/9/2027.",
-      "data": "2026-09-30",
-      "testo": null,
-      "allegati": [
-        {
-          "nome": "Lettera per Presidenti OF 01102026.pdf",
-          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Lettera%20per%20Presidenti%20OF%2001102026.pdf",
-          "dimensione": "69.67 KB"
-        }
-      ],
-      "rilevato_il": "2026-09-30T12:00:00Z",
-      "tipo": "generale"
     }
   ]
 }
