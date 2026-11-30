@@ -98,17 +98,13 @@ const giornoLungo = iso => maiuscola(new Date(iso + "T00:00:00").toLocaleDateStr
 const inizioFinestra = () => { const g = oggi(), dow = (new Date(g + "T00:00:00Z").getUTCDay() + 6) % 7; return piuGiorni(g, -dow - 7); };
 const gruppoUfficio = u => /^Giudice di pace/.test(u) ? "Giudici di pace" : /GIP/.test(u) ? "GIP/GUP" : /Riesame/.test(u) ? "Riesame" : u;
 
-let ultimaVisita = null;
-try {
-  ultimaVisita = localStorage.getItem("ultimaVisitaUdienze");
-  localStorage.setItem("ultimaVisitaUdienze", new Date().toISOString());
-} catch (e) {}
-ultimaVisita = ultimaVisita ? new Date(ultimaVisita) : null;
+// Il badge «Nuovo» compare solo nei primi 3 giorni dalla pubblicazione del documento.
+const GIORNI_NUOVO = 3;
 
 let tutte = [], mensili = [], tipo = "penale", ufficio = "";
 const fineMese = m => { const [a, me] = m.split("-").map(Number); return new Date(Date.UTC(a, me, 0)).toISOString().slice(0, 10); };
 const inTipo = (d, t) => t === "civile" ? d.categoria !== "penale" : d.categoria === "penale";
-const nuovo = d => ultimaVisita && d.rilevato_il && new Date(d.rilevato_il) > ultimaVisita;
+const nuovo = d => { const t = new Date(d.rilevato_il || d.importato_il || 0); return !isNaN(t) && Date.now() - t < GIORNI_NUOVO * 86400000; };
 
 function visibili(conUfficio) {
   const testo = $("#cerca").value.trim().toLowerCase();

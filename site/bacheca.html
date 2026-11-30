@@ -96,17 +96,13 @@ const GIORNI_NOTIZIE_ORDINE = 60;  // le notizie dell'Ordine restano 60 giorni d
 const piuGiorni = (iso, n) => { const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const ultimoGiorno = (pubblicato, scade) => scade || piuGiorni(pubblicato, GIORNI_IN_BACHECA - 1);
 
-let ultimaVisita = null;
-try {
-  ultimaVisita = localStorage.getItem("ultimaVisita");
-  localStorage.setItem("ultimaVisita", new Date().toISOString());
-} catch (e) {}
-ultimaVisita = ultimaVisita ? new Date(ultimaVisita) : null;
+// Il badge «Nuovo» compare solo nei primi 3 giorni dalla pubblicazione.
+const GIORNI_NUOVO = 3;
 
 let voci = [], filtro = "", visibili = PASSO, notizieDal = null;
 
 function nuova(v) {
-  return v.fonte === "ordine" && ultimaVisita && v.rilevato_il && new Date(v.rilevato_il) > ultimaVisita;
+  return v.fonte === "ordine" && v.rilevato_il && Date.now() - new Date(v.rilevato_il) < GIORNI_NUOVO * 86400000;
 }
 
 function voceHtml(v) {
@@ -193,7 +189,7 @@ async function carica() {
   $("#cerca").insertAdjacentHTML("beforebegin",
     a.categorie.filter(c => usate.has(c)).map(c => `<button class="chip ${filtro === c ? "attivo" : ""}" data-filtro="${esc(c)}" data-cat>${esc(c)}</button>`).join(""));
   const nuove = voci.filter(nuova).length;
-  $("#stato-testo").innerHTML = (nuove ? `<strong class="testo-nuovo">${nuove} novità dall'Ordine dalla tua ultima visita</strong> · ` : "") +
+  $("#stato-testo").innerHTML = (nuove ? `<strong class="testo-nuovo">${nuove} novità dall'Ordine negli ultimi 3 giorni</strong> · ` : "") +
     "Notizie dell'Ordine: restano 60 giorni dalla pubblicazione, escluse quelle sulle udienze · Controllo automatico ogni 30 minuti";
   mostra();
 }
