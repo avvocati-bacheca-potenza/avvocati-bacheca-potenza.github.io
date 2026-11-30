@@ -126,8 +126,12 @@ function rigaHtml(d) {
 }
 
 // Documenti validi per un intero mese (es. i turni di convalida), non legati a una giornata.
+// Ordine decrescente: il mese in corso sempre in cima, poi gli altri dal più recente al più vecchio.
+const ordinaMensili = (lista, corrente) => [...lista].sort((a, b) => (b.mese === corrente) - (a.mese === corrente) || b.mese.localeCompare(a.mese));
+
 function mostraMensili() {
-  const box = $("#mensili"), lista = mensili.filter(d => inTipo(d, tipo) && piuGiorni(fineMese(d.mese), GIORNI_MENSILI) >= oggi());
+  const box = $("#mensili"), lista = ordinaMensili(
+    mensili.filter(d => inTipo(d, tipo) && piuGiorni(fineMese(d.mese), GIORNI_MENSILI) >= oggi()), oggi().slice(0, 7));
   box.hidden = !lista.length;
   box.innerHTML = lista.length ? `<h2 class="com-titolo">Documenti del mese</h2><ul class="com-lista">` + lista.map(d => {
     const nome = maiuscola(new Date(d.mese + "-01T00:00:00").toLocaleDateString("it-IT", {month: "long"}));
