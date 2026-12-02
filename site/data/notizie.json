@@ -1,7 +1,47 @@
 {
-  "dal": "2026-10-01",
+  "dal": "2026-10-03",
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
+    {
+      "link": "https://www.ordineavvocatipotenza.it/regolamento-laffidamento-degli-incarici-di-consulenza-legale-arpa-basilicata-0",
+      "titolo": "REGOLAMENTO PER L'AFFIDAMENTO DEGLI INCARICI DI CONSULENZA LEGALE ARPA BASILICATA",
+      "data": "2026-12-02",
+      "testo": null,
+      "allegati": [
+        {
+          "nome": "Del._137_2026..pdf",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Del._137_2026._0.pdf",
+          "dimensione": "2.02 MB"
+        }
+      ],
+      "rilevato_il": "2026-12-02T12:54:29Z",
+      "tipo": "generale"
+    },
+    {
+      "link": "https://www.ordineavvocatipotenza.it/bando-premio-giuseppe-pera-una-tesi-di-dottorato-2027",
+      "titolo": "BANDO PREMIO GIUSEPPE PERA PER UNA TESI DI DOTTORATO 2027",
+      "data": "2026-12-02",
+      "testo": null,
+      "allegati": [
+        {
+          "nome": "bando dottorato premio Giuseppe Pera.pdf",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/bando%20dottorato%20premio%20Giuseppe%20Pera.pdf",
+          "dimensione": "163.21 KB"
+        },
+        {
+          "nome": "Informativa-privacy-2026.pdf",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Informativa-privacy-2026.pdf",
+          "dimensione": "92.39 KB"
+        },
+        {
+          "nome": "modulo-di-domanda-di-partecipazione.docx",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/modulo-di-domanda-di-partecipazione.docx",
+          "dimensione": "55.22 KB"
+        }
+      ],
+      "rilevato_il": "2026-12-02T12:54:29Z",
+      "tipo": "generale"
+    },
     {
       "link": "https://www.ordineavvocatipotenza.it/corte-di-appello-incontro-25-novembre-2026-giornata-internazionale-contro-la-violenza-sulle-donne",
       "titolo": "CORTE DI APPELLO - INCONTRO 25 NOVEMBRE 2026 GIORNATA INTERNAZIONALE CONTRO LA VIOLENZA SULLE DONNE",
@@ -176,21 +216,6 @@
       ],
       "rilevato_il": "2026-10-12T12:00:00Z",
       "tipo": "generale"
-    },
-    {
-      "link": "https://www.ordineavvocatipotenza.it/tribunale-di-potenza-sezione-misure-di-prevenzione-comunicazione-di-variazione-aula-e-orario-di",
-      "titolo": "TRIBUNALE DI POTENZA - SEZIONE MISURE DI PREVENZIONE - COMUNICAZIONE DI VARIAZIONE AULA E ORARIO DI UDIENZA",
-      "data": "2026-10-02",
-      "testo": null,
-      "allegati": [
-        {
-          "nome": "comunicazione orario e aula udienza.pdf",
-          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/comunicazione%20orario%20e%20aula%20udienza.pdf",
-          "dimensione": "487.63 KB"
-        }
-      ],
-      "rilevato_il": "2026-10-02T12:00:00Z",
-      "tipo": "udienze"
     }
   ]
 }
