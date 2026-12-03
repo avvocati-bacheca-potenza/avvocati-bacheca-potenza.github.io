@@ -1,7 +1,22 @@
 {
-  "dal": "2026-10-03",
+  "dal": "2026-10-04",
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
+    {
+      "link": "https://www.ordineavvocatipotenza.it/avviso-pubblico-affidamento-servizio-dpo",
+      "titolo": "AVVISO PUBBLICO AFFIDAMENTO SERVIZIO DPO",
+      "data": "2026-12-03",
+      "testo": null,
+      "allegati": [
+        {
+          "nome": "Avviso_pubblico_per_affidamento_servizio_DPO_ai_sensi_Reg.to_UE_2016_679.pdf",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Avviso_pubblico_per_affidamento_servizio_DPO_ai_sensi_Reg.to_UE_2016_679.pdf",
+          "dimensione": "53.41 KB"
+        }
+      ],
+      "rilevato_il": "2026-12-03T15:39:56Z",
+      "tipo": "generale"
+    },
     {
       "link": "https://www.ordineavvocatipotenza.it/regolamento-laffidamento-degli-incarici-di-consulenza-legale-arpa-basilicata-0",
       "titolo": "REGOLAMENTO PER L'AFFIDAMENTO DEGLI INCARICI DI CONSULENZA LEGALE ARPA BASILICATA",
