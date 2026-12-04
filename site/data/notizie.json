@@ -1,7 +1,22 @@
 {
-  "dal": "2026-10-04",
+  "dal": "2026-10-05",
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
+    {
+      "link": "https://www.ordineavvocatipotenza.it/chiusura-uffici-di-segreteria-07-dicembre-2026",
+      "titolo": "CHIUSURA UFFICI DI SEGRETERIA 07 DICEMBRE 2026",
+      "data": "2026-12-04",
+      "testo": null,
+      "allegati": [
+        {
+          "nome": "chiusura uffici 07 dicembre.pdf",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/chiusura%20uffici%2007%20dicembre_0.pdf",
+          "dimensione": "331.9 KB"
+        }
+      ],
+      "rilevato_il": "2026-12-04T08:52:32Z",
+      "tipo": "generale"
+    },
     {
       "link": "https://www.ordineavvocatipotenza.it/avviso-pubblico-affidamento-servizio-dpo",
       "titolo": "AVVISO PUBBLICO AFFIDAMENTO SERVIZIO DPO",
