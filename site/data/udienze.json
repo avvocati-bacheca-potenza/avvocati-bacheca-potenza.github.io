@@ -412,6 +412,39 @@
    "rilevato_il": "2026-12-03T08:26:31Z"
   },
   {
+   "data": "2026-12-09",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott. Cirillo",
+   "titolo": "DECRETO DR. CIRILLO 9.12.2026",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/DECRETO%20DR.%20CIRILLO%209.12.2026.pdf",
+   "dimensione": "88.89 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dott-cirillo",
+   "rilevato_il": "2026-12-06T06:05:57Z"
+  },
+  {
+   "data": "2026-12-09",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott.ssa Battista",
+   "titolo": "D.F.U. 9.12.26 DR.SSA BATTISTA",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/D.F.U.%209.12.26%20DR.SSA%20BATTISTA.pdf",
+   "dimensione": "155.35 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dottssa-battista",
+   "rilevato_il": "2026-12-06T06:05:57Z"
+  },
+  {
+   "data": "2026-12-09",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott.ssa Mirone",
+   "titolo": "ORDINE DI TRATTAZIONE 9.12.2026 dott.ssa Mirone",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/ORDINE%20DI%20TRATTAZIONE%209.12.2026%20dott.ssa%20Mirone.docx",
+   "dimensione": "33.46 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dottssa-mirone",
+   "rilevato_il": "2026-12-06T06:05:57Z"
+  },
+  {
    "data": "2026-12-10",
    "categoria": "penale",
    "ufficio": "Tribunale",
@@ -445,6 +478,17 @@
    "rilevato_il": "2026-12-03T08:26:31Z"
   },
   {
+   "data": "2026-12-11",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott. Di Iesu",
+   "titolo": "Comunicazione fasce orarie - Udienza 11 dicembre 2026 dr. Michele Di Iesu",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Comunicazione%20fasce%20orarie%20-%20Udienza%2011%20dicembre%202026%20dr.%20Michele%20Di%20Iesu.pdf",
+   "dimensione": "115.74 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dott-di-iesu",
+   "rilevato_il": "2026-12-06T06:05:57Z"
+  },
+  {
    "data": "2026-12-15",
    "categoria": "civile",
    "ufficio": "Corte d'Appello",
@@ -476,7 +520,18 @@
    "dimensione": "431.13 KB",
    "pagina": "/trattazione-udienze/corte-dappello/sezione-civile/collegio-primo-coll",
    "rilevato_il": "2026-12-03T08:26:31Z"
+  },
+  {
+   "data": "2027-01-12",
+   "categoria": "civile",
+   "ufficio": "Corte d'Appello",
+   "magistrato": "Secondo Collegio (Coll. B)",
+   "titolo": "12.01.2027 coll. B",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/12.01.2027%20coll.%20B.pdf",
+   "dimensione": "439.62 KB",
+   "pagina": "/trattazione-udienze/corte-dappello/sezione-civile/corte-dappello-secondo-collegio-coll-b",
+   "rilevato_il": "2026-12-06T06:05:57Z"
   }
  ],
- "aggiornato_il": "2026-12-03T08:26:31Z"
+ "aggiornato_il": "2026-12-06T06:05:57Z"
 }
