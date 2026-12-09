@@ -1,7 +1,42 @@
 {
-  "dal": "2026-10-05",
+  "dal": "2026-10-10",
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
+    {
+      "link": "https://www.ordineavvocatipotenza.it/tribunale-di-potenza-sezione-misure-di-prevenzione",
+      "titolo": "TRIBUNALE DI POTENZA - SEZIONE MISURE DI PREVENZIONE",
+      "data": "2026-12-09",
+      "testo": null,
+      "allegati": [
+        {
+          "nome": "COMUNICAZIONE VARIAZIONE ORARIO_.pdf",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/COMUNICAZIONE%20VARIAZIONE%20ORARIO_.pdf",
+          "dimensione": "116.61 KB"
+        }
+      ],
+      "rilevato_il": "2026-12-09T15:16:40Z",
+      "tipo": "generale"
+    },
+    {
+      "link": "https://www.ordineavvocatipotenza.it/ministero-della-giustizia-progetto-pinto-paga-indicazioni-operative-i-difensori",
+      "titolo": "MINISTERO DELLA GIUSTIZIA - PROGETTO PINTO PAGA INDICAZIONI OPERATIVE PER I DIFENSORI",
+      "data": "2026-12-09",
+      "testo": null,
+      "allegati": [
+        {
+          "nome": "Progetto PintoPaga.pdf",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Progetto%20PintoPaga.pdf",
+          "dimensione": "102.71 KB"
+        },
+        {
+          "nome": "NotaCapoDOG_Designazionecommissariadacta(1).pdf",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/NotaCapoDOG_Designazionecommissariadacta%281%29.pdf",
+          "dimensione": "2.09 MB"
+        }
+      ],
+      "rilevato_il": "2026-12-09T15:16:40Z",
+      "tipo": "generale"
+    },
     {
       "link": "https://www.ordineavvocatipotenza.it/convocazione-elezioni-il-rinnovo-del-consiglio-dellordine-degli-avvocati-di-potenza-triennio-2027",
       "titolo": "CONVOCAZIONE ELEZIONI PER IL RINNOVO DEL CONSIGLIO DELL'ORDINE DEGLI AVVOCATI DI POTENZA TRIENNIO 2027-2029",
