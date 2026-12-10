@@ -349,6 +349,17 @@
    "data": "2026-12-11",
    "categoria": "penale",
    "ufficio": "Tribunale",
+   "magistrato": "Collegio A",
+   "titolo": "decreto 11.12.2026 smistamento orario",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/decreto%2011.12.2026%20smistamento%20orario.pdf",
+   "dimensione": "90.19 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/collegio",
+   "rilevato_il": "2026-12-10T22:02:01Z"
+  },
+  {
+   "data": "2026-12-11",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
    "magistrato": "Collegio B",
    "titolo": "COLLEGIO B - ORDINE DI CHIAMATA UDIENZA DEL 11.12.2026_",
    "url": "https://www.ordineavvocatipotenza.it/sites/default/files/COLLEGIO%20B%20-%20ORDINE%20DI%20CHIAMATA%20UDIENZA%20DEL%2011.12.2026_.pdf",
@@ -472,10 +483,21 @@
    "ufficio": "Tribunale",
    "magistrato": "Collegio A",
    "titolo": "Collegio A - Ordine di chiamata - Udienza del 16.12.2026",
-   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Collegio%20A%20-%20Ordine%20di%20chiamata%20-%20Udienza%20del%2016.12.2026.pdf",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Collegio%20A%20-%20Ordine%20di%20chiamata%20-%20Udienza%20del%2016.12.2026_0.pdf",
    "dimensione": "165.37 KB",
    "pagina": "/trattazione-udienze/tribunale/sezione-penale/collegio",
-   "rilevato_il": "2026-12-09T15:16:41Z"
+   "rilevato_il": "2026-12-10T22:02:01Z"
+  },
+  {
+   "data": "2026-12-16",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott. Cirillo",
+   "titolo": "decreto udienza 16.12.2026 dott. Cirillo",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/decreto%20udienza%2016.12.2026%20dott.%20Cirillo.pdf",
+   "dimensione": "170.06 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dott-cirillo",
+   "rilevato_il": "2026-12-10T22:02:01Z"
   },
   {
    "data": "2026-12-17",
@@ -511,5 +533,5 @@
    "rilevato_il": "2026-12-06T06:05:57Z"
   }
  ],
- "aggiornato_il": "2026-12-09T15:16:41Z"
+ "aggiornato_il": "2026-12-10T22:02:01Z"
 }
