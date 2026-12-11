@@ -45,3 +45,15 @@ Gli annunci scaduti restano nel file e si possono ripubblicare cambiando le date
 Si mostrano solo quelle pubblicate dalla data `dal` in `site/data/notizie.json` (oggi 2026-11-01).
 GitHub può ritardare di qualche minuto i controlli programmati; il controllo si può avviare a mano da
 Actions → "Aggiorna e pubblica" → "Run workflow".
+
+## Aggiornamento automatico ogni giorno
+
+- **Sito dell'Ordine:** GitHub controlla le notizie ogni 30 minuti e le udienze ogni ora, anche a computer spento.
+- **Cartella Udienze (sul Mac):** ogni mattina alle 7:30 macOS avvia l'app `~/Applications/Aggiornamento Ordine Avvocati.app`
+  (attività `~/Library/LaunchAgents/it.ordineavvocatipotenza.aggiornamento.plist`), che lancia `scripts/aggiornamento_giornaliero.sh`:
+  scarica le novità da GitHub, controlla il sito dell'Ordine, importa i documenti nuovi della cartella `~/Desktop/Sviluppo/Udienze`,
+  pubblica se qualcosa è cambiato e controlla che il sito risponda. Se il Mac è spento alle 7:30, parte al primo accesso.
+- Il resoconto è in `~/Library/Logs/OrdineAvvocatiPotenza.log`. Se un file della cartella non ha un magistrato riconoscibile
+  non viene pubblicato: arriva una notifica e va indicato in `scripts/assegnazioni_udienze.json`.
+- Per fermare l'aggiornamento automatico: `launchctl bootout gui/$(id -u)/it.ordineavvocatipotenza.aggiornamento`.
+  Per cambiare l'orario: modificare `Hour` e `Minute` nel file `.plist` e ricaricarlo con `launchctl bootstrap`.

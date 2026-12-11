@@ -8,6 +8,8 @@ e, se non c'è, copia il file in site/udienze-locali/ e lo registra in site/data
 
 Uso:  python3 scripts/importa_udienze_locali.py [--prova] [--cartella PERCORSO]
           [--assegna "nome file=Dott.ssa Cognome"] [--titolo "nome file=Titolo da mostrare"]
+Le assegnazioni già decise stanno in scripts/assegnazioni_udienze.json (file -> magistrato / titolo) e vengono usate da sole.
+Con --notifica avvisa con una notifica di macOS dei documenti importati e dei file da verificare (uso automatico).
 Con --prova non si scrive nulla. I file senza magistrato riconoscibile vanno indicati con --assegna.
 """
 
@@ -18,7 +20,9 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
+import time
 import unicodedata
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -74,6 +78,22 @@ def mese_nel_nome(nome):
     return "%04d-%02d" % (int(m.group(2)), MESI[m.group(1)]) if m else None
 
 
+def titolo_automatico(nome, mese):
+    """Titolo da mostrare: per i turni mensili «Turni di convalida e giudizi direttissimi – mese anno»."""
+    if mese and "turni" in normalizza(nome):
+        nomi = {v: k for k, v in MESI.items() if len(k) > 4}
+        return "Turni di convalida e giudizi direttissimi – %s %s" % (nomi[int(mese[5:])], mese[:4])
+    return os.path.splitext(nome)[0].strip()
+
+
+def notifica(testo):
+    try:
+        subprocess.run(["osascript", "-e", 'display notification %s with title "Ordine Avvocati Potenza" sound name "Glass"' % json.dumps(testo)],
+                       timeout=15, check=False)
+    except OSError:
+        pass
+
+
 def dimensione(percorso):
     return "%.2f KB" % (os.path.getsize(percorso) / 1024)
 
@@ -94,9 +114,16 @@ def main():
     ap.add_argument("--prova", action="store_true")
     ap.add_argument("--assegna", action="append", default=[])
     ap.add_argument("--titolo", action="append", default=[])
+    ap.add_argument("--notifica", action="store_true")
     args = ap.parse_args()
     assegna = dict(x.split("=", 1) for x in args.assegna)
     titoli = dict(x.split("=", 1) for x in args.titolo)
+    file_mappa = os.path.join(QUI, "assegnazioni_udienze.json")
+    if os.path.exists(file_mappa):
+        mappa = json.load(open(file_mappa, encoding="utf-8"))
+        assegna = {**mappa.get("assegna", {}), **assegna}
+        titoli = {**mappa.get("titolo", {}), **titoli}
+    da_verificare = []
 
     sito = json.load(open(FILE_SITO, encoding="utf-8"))["udienze"]
     pubblicati = {}
@@ -118,22 +145,26 @@ def main():
         giorni = [g for g in date_nel_nome(nome)]
         mese = None if giorni else mese_nel_nome(nome)
         if not giorni and not mese:
-            esito.append(("DA VERIFICARE", nome, "nessuna data riconoscibile nel nome")); continue
+            esito.append(("DA VERIFICARE", nome, "nessuna data riconoscibile nel nome"))
+            if time.time() - os.path.getmtime(percorso) < 36 * 3600: da_verificare.append(nome)
+            continue
         if giorni and max(giorni) < da:
             esito.append(("troppo vecchio", nome, "udienza prima di %s" % da)); continue
         if mese and fine_mese(mese) + datetime.timedelta(days=7) < oggi:
             esito.append(("troppo vecchio", nome, "mese %s" % mese)); continue
         cand = riconosci(nome, assegna.get(nome))
         if not cand and not mese:
-            esito.append(("DA VERIFICARE", nome, "magistrato non riconosciuto: usare --assegna")); continue
+            esito.append(("DA VERIFICARE", nome, "magistrato non riconosciuto: usare --assegna"))
+            if time.time() - os.path.getmtime(percorso) < 36 * 3600: da_verificare.append(nome)
+            continue
         if mese and not cand:
-            cand = [("penale", "Tribunale", assegna.get(nome, "Sezione penale"))]
+            cand = [("penale", "Tribunale", assegna.get(nome, "Presidente della sezione penale" if "turni" in normalizza(nome) else "Sezione penale"))]
         # già pubblicato sul sito dell'Ordine? (stesso giorno e stesso magistrato)
         if giorni and any(m in pubblicati.get(g.isoformat(), set()) for g in giorni for _, _, m in cand):
             esito.append(("già sul sito", nome, "%s %s" % (giorni[0], cand[0][2]))); continue
         categoria, ufficio, magistrato = cand[0]
         voce = {"data": giorni[0].isoformat() if giorni else None, "mese": mese, "categoria": categoria, "ufficio": ufficio,
-                "magistrato": magistrato, "titolo": titoli.get(nome) or os.path.splitext(nome)[0].strip(),
+                "magistrato": magistrato, "titolo": titoli.get(nome) or titolo_automatico(nome, mese),
                 "url": "udienze-locali/" + slug(nome), "dimensione": dimensione(percorso), "sha1": sha1,
                 "origine": nome, "importato_il": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")}
         # più giorni nel nome: una voce per giorno (stesso file)
@@ -147,6 +178,8 @@ def main():
 
     for stato, nome, nota in esito:
         print("%-14s %-62s %s" % (stato, nome[:62], nota))
+    if args.notifica and da_verificare:
+        notifica("Cartella Udienze: %d file da verificare (%s)" % (len(da_verificare), da_verificare[0][:40]))
     if args.prova or not nuovi:
         print("\n(prova: nulla scritto)" if args.prova else "\nNessun documento nuovo.")
         return
@@ -154,6 +187,8 @@ def main():
     json.dump(locali, open(FILE_LOCALI, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(FILE_LOCALI, "a").write("\n")
     print("\nImportati %d documenti in %s" % (len(nuovi), os.path.relpath(FILE_LOCALI)))
+    if args.notifica:
+        notifica("Udienze: %d nuovo/i documento/i dalla cartella pubblicato/i sul sito" % len(nuovi))
 
 
 if __name__ == "__main__":
