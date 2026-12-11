@@ -53,6 +53,7 @@ Actions → "Aggiorna e pubblica" → "Run workflow".
   (attività `~/Library/LaunchAgents/it.ordineavvocatipotenza.aggiornamento.plist`), che lancia `scripts/aggiornamento_giornaliero.sh`:
   scarica le novità da GitHub, controlla il sito dell'Ordine, importa i documenti nuovi della cartella `~/Desktop/Sviluppo/Udienze`,
   pubblica se qualcosa è cambiato e controlla che il sito risponda. Se il Mac è spento all'ora prevista, parte al primo accesso.
+- **Cartella Media (eventi formativi):** le locandine nuove vengono solo segnalate con una notifica (`importa_eventi_media.py --solo-avvisa`): la lettura automatica del testo (`ocr_locandina.swift`) non è abbastanza affidabile per pubblicare da sola. Le locandine già gestite sono in `scripts/media_gestiti.json`. Poi si chiede a Claude di pubblicare l'evento.
 - Il resoconto è in `~/Library/Logs/OrdineAvvocatiPotenza.log`. Se un file della cartella non ha un magistrato riconoscibile
   non viene pubblicato: arriva una notifica e va indicato in `scripts/assegnazioni_udienze.json`.
 - Per fermare l'aggiornamento automatico: `launchctl bootout gui/$(id -u)/it.ordineavvocatipotenza.aggiornamento`.

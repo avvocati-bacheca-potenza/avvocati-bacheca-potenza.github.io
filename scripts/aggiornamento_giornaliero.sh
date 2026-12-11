@@ -41,7 +41,10 @@ trap 'rmdir "$BLOCCO" 2>/dev/null' EXIT
   echo "-- Cartella Udienze"
   python3 scripts/importa_udienze_locali.py --notifica 2>&1 | grep -v "troppo vecchio"
 
-  git add -A site/data site/udienze-locali
+  echo "-- Cartella Media (eventi formativi)"
+  python3 scripts/importa_eventi_media.py --solo-avvisa --notifica 2>&1 | tail -5
+
+  git add -A site/data site/udienze-locali site/img
   if git diff --cached --quiet; then
     echo "-- Nessuna modifica da pubblicare"
   else
