@@ -448,6 +448,17 @@
    "data": "2026-12-15",
    "categoria": "penale",
    "ufficio": "Tribunale",
+   "magistrato": "Collegio A",
+   "titolo": "Collegio A - Ordine di chiamata - Udienza del 15.12.2026",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Collegio%20A%20-%20Ordine%20di%20chiamata%20-%20Udienza%20del%2015.12.2026.pdf",
+   "dimensione": "176.62 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/collegio",
+   "rilevato_il": "2026-12-11T19:19:16Z"
+  },
+  {
+   "data": "2026-12-15",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
    "magistrato": "Dott.ssa Bonamico",
    "titolo": "DECRETO COA DR.SSA BONAMICO 15.12.26",
    "url": "https://www.ordineavvocatipotenza.it/sites/default/files/DECRETO%20COA%20DR.SSA%20BONAMICO%2015.12.26.pdf",
@@ -465,6 +476,17 @@
    "dimensione": "182.54 KB",
    "pagina": "/trattazione-udienze/tribunale/sezione-penale/dottssa-loffredo",
    "rilevato_il": "2026-12-09T15:16:41Z"
+  },
+  {
+   "data": "2026-12-15",
+   "categoria": "penale",
+   "ufficio": "Tribunale – GIP/GUP",
+   "magistrato": "Dott.ssa Petrocelli",
+   "titolo": "Statino 15.12.26 dott.ssa Petrocelli",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Statino%2015.12.26%20dott.ssa%20Petrocelli.pdf",
+   "dimensione": "156.58 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/ufficio-gip-gup/dottssa-petrocelli",
+   "rilevato_il": "2026-12-11T19:19:16Z"
   },
   {
    "data": "2026-12-16",
@@ -500,6 +522,28 @@
    "rilevato_il": "2026-12-10T22:02:01Z"
   },
   {
+   "data": "2026-12-16",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott.ssa Battista",
+   "titolo": "D.F.U. 16.12.26 DR.SSA BATTISTA",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/D.F.U.%2016.12.26%20DR.SSA%20BATTISTA.docx",
+   "dimensione": "60.02 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dottssa-battista",
+   "rilevato_il": "2026-12-11T19:19:16Z"
+  },
+  {
+   "data": "2026-12-16",
+   "categoria": "penale",
+   "ufficio": "Tribunale – GIP/GUP",
+   "magistrato": "Dott.ssa Iura",
+   "titolo": "STATINO 16.12.2026 DOTT.SSA IURA",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/STATINO%2016.12.2026%20DOTT.SSA%20IURA%20.pdf",
+   "dimensione": "162.3 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/ufficio-gip-gup/dottssa-iura",
+   "rilevato_il": "2026-12-11T19:19:16Z"
+  },
+  {
    "data": "2026-12-17",
    "categoria": "civile",
    "ufficio": "Giudice di pace di Bella",
@@ -533,5 +577,5 @@
    "rilevato_il": "2026-12-06T06:05:57Z"
   }
  ],
- "aggiornato_il": "2026-12-10T22:02:01Z"
+ "aggiornato_il": "2026-12-11T19:19:16Z"
 }
