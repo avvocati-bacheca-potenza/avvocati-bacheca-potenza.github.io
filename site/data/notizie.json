@@ -1,5 +1,5 @@
 {
-  "dal": "2026-10-10",
+  "dal": "2026-10-13",
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
     {
@@ -280,21 +280,6 @@
         }
       ],
       "rilevato_il": "2026-10-20T12:00:00Z",
-      "tipo": "generale"
-    },
-    {
-      "link": "https://www.ordineavvocatipotenza.it/attivazione-servizio-di-help-desk-straordinario-%E2%80%93-piattaforma-gestionale-difese-dufficio-gdu",
-      "titolo": "ATTIVAZIONE SERVIZIO DI HELP DESK STRAORDINARIO – PIATTAFORMA GESTIONALE DIFESE D'UFFICIO (GDU)",
-      "data": "2026-10-12",
-      "testo": null,
-      "allegati": [
-        {
-          "nome": "20261012105612251.pdf",
-          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/20261012105612251.pdf",
-          "dimensione": "31.28 KB"
-        }
-      ],
-      "rilevato_il": "2026-10-12T12:00:00Z",
       "tipo": "generale"
     }
   ]
