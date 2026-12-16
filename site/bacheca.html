@@ -113,11 +113,11 @@ function voceHtml(v) {
         <span class="fonte-ordine">Ordine Avvocati</span>
         <span>${data(v.data)}</span>
       </div>
-      <h3><a class="titolo-link" href="${esc(v.link)}" target="_blank" rel="noopener">${esc(v.titolo)}</a></h3>
+      <h3>${v.locale ? esc(v.titolo) : `<a class="titolo-link" href="${esc(v.link)}" target="_blank" rel="noopener">${esc(v.titolo)}</a>`}</h3>
       ${v.testo ? `<p>${esc(v.testo)}</p>` : ""}
       ${(v.allegati || []).length ? `<ul class="allegati">${v.allegati.map(a =>
         `<li><a href="${esc(a.url)}" target="_blank" rel="noopener"><span class="tipo-file">${esc((a.nome.split(".").pop() || "file").slice(0, 4))}</span>${esc(a.nome)}</a>${a.dimensione ? ` <span class="dim">${esc(a.dimensione)}</span>` : ""}</li>`).join("")}</ul>` : ""}
-      <div class="piede"><a href="${esc(v.link)}" target="_blank" rel="noopener">Leggi sul sito dell'Ordine ›</a></div>
+      ${v.locale ? "" : `<div class="piede"><a href="${esc(v.link)}" target="_blank" rel="noopener">Leggi sul sito dell'Ordine ›</a></div>`}
     </li>`;
   }
   return `<li class="annuncio ${v.in_evidenza ? "evidenza" : ""}">

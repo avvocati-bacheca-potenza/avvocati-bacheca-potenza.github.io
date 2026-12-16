@@ -3,6 +3,22 @@
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
     {
+      "link": "documenti/certificato-malfunzionamento-IDC5390.pdf",
+      "locale": true,
+      "titolo": "Certificazione di mancato funzionamento dei sistemi informatici del dominio Giustizia (art. 196 quater disp. att. c.p.c.)",
+      "data": "2026-12-16",
+      "testo": "Il Ministero della Giustizia certifica il mancato funzionamento dei servizi di pagamento del dominio Giustizia, in tutto il territorio nazionale, dalle ore 08:45 del 14/12/2026 (malfunzionamento tuttora in corso). Il certificato ha valore provvisorio.",
+      "allegati": [
+        {
+          "nome": "CertificatoMalfunzionamento_IDC5390_signed.pdf",
+          "url": "documenti/certificato-malfunzionamento-IDC5390.pdf",
+          "dimensione": "131 KB"
+        }
+      ],
+      "rilevato_il": "2026-12-16T15:24:31Z",
+      "tipo": "generale"
+    },
+    {
       "link": "https://www.ordineavvocatipotenza.it/invito-comunicare-la-disponibilit%C3%A0-far-parte-del-seggio-elettorale-le-elezioni-il-rinnovo-del",
       "titolo": "INVITO A COMUNICARE LA DISPONIBILITÀ A FAR PARTE DEL SEGGIO ELETTORALE PER LE ELEZIONI PER IL RINNOVO DEL CONSIGLIO DELL'ORDINE - TRIENNIO 2027-2029",
       "data": "2026-12-12",
