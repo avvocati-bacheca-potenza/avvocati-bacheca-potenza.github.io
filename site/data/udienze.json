@@ -401,6 +401,17 @@
    "rilevato_il": "2026-12-16T06:22:56Z"
   },
   {
+   "data": "2026-12-23",
+   "categoria": "penale",
+   "ufficio": "Giudice di pace di Potenza",
+   "magistrato": "Dott.ssa Brunetti",
+   "titolo": "dott.ssa Brunetti ud. 23.12.2026",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/dott.ssa%20Brunetti%20ud.%2023.12.2026.pdf",
+   "dimensione": "38.15 KB",
+   "pagina": "/trattazione-udienze/giudice-di-pace/giudice-di-pace-di-potenza/sezione-penale/dottssa-brunetti",
+   "rilevato_il": "2026-12-16T15:03:42Z"
+  },
+  {
    "data": "2027-01-12",
    "categoria": "civile",
    "ufficio": "Corte d'Appello",
@@ -421,7 +432,29 @@
    "dimensione": "439.62 KB",
    "pagina": "/trattazione-udienze/corte-dappello/sezione-civile/corte-dappello-secondo-collegio-coll-b",
    "rilevato_il": "2026-12-06T06:05:57Z"
+  },
+  {
+   "data": "2027-01-19",
+   "categoria": "civile",
+   "ufficio": "Corte d'Appello",
+   "magistrato": "Collegio Primo (Coll. A)",
+   "titolo": "DECRETO 19.01.27",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/DECRETO%2019.01.27.pdf",
+   "dimensione": "695.64 KB",
+   "pagina": "/trattazione-udienze/corte-dappello/sezione-civile/collegio-primo-coll",
+   "rilevato_il": "2026-12-16T15:03:42Z"
+  },
+  {
+   "data": "2027-01-26",
+   "categoria": "civile",
+   "ufficio": "Corte d'Appello",
+   "magistrato": "Collegio Primo (Coll. A)",
+   "titolo": "DECRETO 26.01.27",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/DECRETO%2026.01.27.pdf",
+   "dimensione": "734.86 KB",
+   "pagina": "/trattazione-udienze/corte-dappello/sezione-civile/collegio-primo-coll",
+   "rilevato_il": "2026-12-16T15:03:42Z"
   }
  ],
- "aggiornato_il": "2026-12-16T06:22:56Z"
+ "aggiornato_il": "2026-12-16T15:03:42Z"
 }
