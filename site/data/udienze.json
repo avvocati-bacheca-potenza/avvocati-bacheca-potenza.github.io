@@ -357,6 +357,28 @@
    "rilevato_il": "2026-12-14T16:06:43Z"
   },
   {
+   "data": "2026-12-17",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott.ssa Caprio",
+   "titolo": "17.12.2026 dott.ssa Rosalia Caprio",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/17.12.2026%20dott.ssa%20Rosalia%20Caprio.docx",
+   "dimensione": "22.19 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dottssa-caprio",
+   "rilevato_il": "2026-12-16T06:22:56Z"
+  },
+  {
+   "data": "2026-12-18",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott. Di Iesu",
+   "titolo": "Comunicazione fasce orarie - Udienza Straordinaria 18 Dicembre 2026  dr. Michele Di Iesu",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Comunicazione%20fasce%20orarie%20-%20Udienza%20Straordinaria%2018%20Dicembre%202026%20%20dr.%20Michele%20Di%20Iesu.pdf",
+   "dimensione": "50.26 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dott-di-iesu",
+   "rilevato_il": "2026-12-16T06:22:56Z"
+  },
+  {
    "data": "2026-12-22",
    "categoria": "civile",
    "ufficio": "Giudice di pace di Vietri di Potenza",
@@ -366,6 +388,17 @@
    "dimensione": "102.25 KB",
    "pagina": "/trattazione-udienze/giudice-di-pace/giudice-di-pace-di-vietri-di-potenza",
    "rilevato_il": "2026-12-14T16:06:43Z"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "penale",
+   "ufficio": "Giudice di pace di Potenza",
+   "magistrato": "Dott.ssa Bonifacio",
+   "titolo": "Dott. ssa Bonifacio ud. 22.12.26",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Dott.%20ssa%20Bonifacio%20ud.%2022.12.26.pdf",
+   "dimensione": "33.52 KB",
+   "pagina": "/trattazione-udienze/giudice-di-pace/giudice-di-pace-di-potenza/sezione-penale/dottssa-bonifacio",
+   "rilevato_il": "2026-12-16T06:22:56Z"
   },
   {
    "data": "2027-01-12",
@@ -390,5 +423,5 @@
    "rilevato_il": "2026-12-06T06:05:57Z"
   }
  ],
- "aggiornato_il": "2026-12-15T06:54:42Z"
+ "aggiornato_il": "2026-12-16T06:22:56Z"
 }
