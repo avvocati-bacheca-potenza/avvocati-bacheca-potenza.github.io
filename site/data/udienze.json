@@ -1,6 +1,6 @@
 {
  "da": "2026-12-07",
- "pagine_lette": 1,
+ "pagine_lette": 64,
  "pagine_totali": 64,
  "fonte": "https://www.ordineavvocatipotenza.it/provvedimenti-di-rinvio-delle-udienze",
  "udienze": [
@@ -401,6 +401,17 @@
    "rilevato_il": "2026-12-16T06:22:56Z"
   },
   {
+   "data": "2026-12-22",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott.ssa Bonamico",
+   "titolo": "DECRETO DR.SSA BONAMICO 22.12.2026",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/DECRETO%20DR.SSA%20BONAMICO%2022.12.2026.pdf",
+   "dimensione": "120.53 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dottssa-bonamico",
+   "rilevato_il": "2026-12-17T08:56:06Z"
+  },
+  {
    "data": "2026-12-23",
    "categoria": "penale",
    "ufficio": "Giudice di pace di Potenza",
@@ -456,5 +467,5 @@
    "rilevato_il": "2026-12-16T15:03:42Z"
   }
  ],
- "aggiornato_il": "2026-12-16T19:05:38Z"
+ "aggiornato_il": "2026-12-17T08:56:06Z"
 }
