@@ -1,7 +1,22 @@
 {
-  "dal": "2026-10-13",
+  "dal": "2026-10-18",
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
+    {
+      "link": "https://www.ordineavvocatipotenza.it/udepe-di-potenza-variazione-della-giornata-di-rientro-pomeridiano-pre-festivo-del-24-e-31-dicembre",
+      "titolo": "UDEPE DI POTENZA - VARIAZIONE DELLA GIORNATA DI RIENTRO POMERIDIANO PRE-FESTIVO DEL 24 E 31 DICEMBRE 2026",
+      "data": "2026-12-17",
+      "testo": null,
+      "allegati": [
+        {
+          "nome": "UDEPE DI POTENZA - VARIAZIONE RIENTRO POMERIDIANO.pdf",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/UDEPE%20DI%20POTENZA%20-%20VARIAZIONE%20RIENTRO%20POMERIDIANO.pdf",
+          "dimensione": "85.63 KB"
+        }
+      ],
+      "rilevato_il": "2026-12-17T17:18:45Z",
+      "tipo": "generale"
+    },
     {
       "link": "documenti/certificato-malfunzionamento-IDC5390.pdf",
       "locale": true,
