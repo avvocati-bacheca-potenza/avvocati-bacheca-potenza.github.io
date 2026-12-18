@@ -379,6 +379,17 @@
    "rilevato_il": "2026-12-16T06:22:56Z"
   },
   {
+   "data": "2026-12-21",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott.ssa Caprio",
+   "titolo": "21.12.2026 dott.ssa Rosalia Caprio",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/21.12.2026%20dott.ssa%20Rosalia%20Caprio.docx",
+   "dimensione": "21.57 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dottssa-caprio",
+   "rilevato_il": "2026-12-18T12:59:54Z"
+  },
+  {
    "data": "2026-12-22",
    "categoria": "civile",
    "ufficio": "Giudice di pace di Vietri di Potenza",
@@ -410,6 +421,17 @@
    "dimensione": "120.53 KB",
    "pagina": "/trattazione-udienze/tribunale/sezione-penale/dottssa-bonamico",
    "rilevato_il": "2026-12-17T08:56:06Z"
+  },
+  {
+   "data": "2026-12-22",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott.ssa Loffredo",
+   "titolo": "ordine di chiamata del 22.12.26 Loffredo",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/ordine%20di%20chiamata%20del%2022.12.26%20Loffredo.pdf",
+   "dimensione": "336.06 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dottssa-loffredo",
+   "rilevato_il": "2026-12-18T12:59:54Z"
   },
   {
    "data": "2026-12-23",
@@ -467,5 +489,5 @@
    "rilevato_il": "2026-12-16T15:03:42Z"
   }
  ],
- "aggiornato_il": "2026-12-17T08:56:06Z"
+ "aggiornato_il": "2026-12-18T12:59:54Z"
 }

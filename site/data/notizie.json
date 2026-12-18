@@ -1,7 +1,22 @@
 {
-  "dal": "2026-10-18",
+  "dal": "2026-10-19",
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
+    {
+      "link": "https://www.ordineavvocatipotenza.it/ripristino-pagopa-pagamento-contributo-unificato",
+      "titolo": "RIPRISTINO PAGOPA - PAGAMENTO CONTRIBUTO UNIFICATO",
+      "data": "2026-12-18",
+      "testo": null,
+      "allegati": [
+        {
+          "nome": "20261218124959482.pdf",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/20261218124959482.pdf",
+          "dimensione": "60.35 KB"
+        }
+      ],
+      "rilevato_il": "2026-12-18T12:59:53Z",
+      "tipo": "generale"
+    },
     {
       "link": "https://www.ordineavvocatipotenza.it/udepe-di-potenza-variazione-della-giornata-di-rientro-pomeridiano-pre-festivo-del-24-e-31-dicembre",
       "titolo": "UDEPE DI POTENZA - VARIAZIONE DELLA GIORNATA DI RIENTRO POMERIDIANO PRE-FESTIVO DEL 24 E 31 DICEMBRE 2026",
