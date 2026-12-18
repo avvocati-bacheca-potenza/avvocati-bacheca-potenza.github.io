@@ -49,7 +49,7 @@ Actions → "Aggiorna e pubblica" → "Run workflow".
 ## Aggiornamento automatico ogni giorno
 
 - **Sito dell'Ordine:** GitHub controlla le notizie ogni 30 minuti e le udienze ogni ora, anche a computer spento.
-- **Cartella Udienze (sul Mac):** due volte al giorno, alle 7:30 e alle 20:00, macOS avvia l'app `~/Applications/Aggiornamento Ordine Avvocati.app`
+- **Cartella Udienze (sul Mac):** tre volte al giorno, alle 10:00, alle 14:00 e alle 20:00, macOS avvia l'app `~/Applications/Aggiornamento Ordine Avvocati.app`
   (attività `~/Library/LaunchAgents/it.ordineavvocatipotenza.aggiornamento.plist`), che lancia `scripts/aggiornamento_giornaliero.sh`:
   scarica le novità da GitHub, controlla il sito dell'Ordine, importa i documenti nuovi della cartella `~/Desktop/Sviluppo/Udienze`,
   pubblica se qualcosa è cambiato e controlla che il sito risponda. Se il Mac è spento all'ora prevista, parte al primo accesso.
@@ -57,4 +57,4 @@ Actions → "Aggiorna e pubblica" → "Run workflow".
 - Il resoconto è in `~/Library/Logs/OrdineAvvocatiPotenza.log`. Se un file della cartella non ha un magistrato riconoscibile
   non viene pubblicato: arriva una notifica e va indicato in `scripts/assegnazioni_udienze.json`.
 - Per fermare l'aggiornamento automatico: `launchctl bootout gui/$(id -u)/it.ordineavvocatipotenza.aggiornamento`.
-  Per cambiare gli orari: modificare `Hour` e `Minute` dei due blocchi nel file `.plist` e ricaricarlo con `launchctl bootstrap`.
+  Per cambiare gli orari: modificare `Hour` e `Minute` dei tre blocchi nel file `.plist` e ricaricarlo con `launchctl bootstrap`.
