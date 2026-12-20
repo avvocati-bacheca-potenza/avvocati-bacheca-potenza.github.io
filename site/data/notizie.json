@@ -1,5 +1,5 @@
 {
-  "dal": "2026-10-19",
+  "dal": "2026-10-21",
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
     {
@@ -326,21 +326,6 @@
         }
       ],
       "rilevato_il": "2026-10-21T12:00:00Z",
-      "tipo": "generale"
-    },
-    {
-      "link": "https://www.ordineavvocatipotenza.it/ddg-asp-n-202600933-del-16102026-notifica",
-      "titolo": "DDG ASP N. 2026/00933 Del 16/10/2026 - NOTIFICA",
-      "data": "2026-10-20",
-      "testo": null,
-      "allegati": [
-        {
-          "nome": "documento_1792404138389 (1).pdf",
-          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/documento_1792404138389%20%281%29.pdf",
-          "dimensione": "331.36 KB"
-        }
-      ],
-      "rilevato_il": "2026-10-20T12:00:00Z",
       "tipo": "generale"
     }
   ]
