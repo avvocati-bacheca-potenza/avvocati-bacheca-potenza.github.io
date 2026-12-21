@@ -1,5 +1,5 @@
 {
-  "dal": "2026-10-21",
+  "dal": "2026-10-22",
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
     {
@@ -311,21 +311,6 @@
         }
       ],
       "rilevato_il": "2026-10-30T12:00:00Z",
-      "tipo": "generale"
-    },
-    {
-      "link": "https://www.ordineavvocatipotenza.it/ministero-della-giustiza-prosecuzione-ed-estensione-della-sperimentazione-del-portale-deposito-atti",
-      "titolo": "MINISTERO DELLA GIUSTIZA - PROSECUZIONE ED ESTENSIONE DELLA SPERIMENTAZIONE DEL PORTALE DEPOSITO ATTI PENALI 2.0",
-      "data": "2026-10-21",
-      "testo": null,
-      "allegati": [
-        {
-          "nome": "NOTA PER UFFICI E AVVOCATI - POTENZA - PDP 2.0_v.1.1 _signed (3).pdf",
-          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/NOTA%20PER%20UFFICI%20E%20AVVOCATI%20-%20POTENZA%20-%20PDP%202.0_v.1.1%20_signed%20%283%29_0.pdf",
-          "dimensione": "319.2 KB"
-        }
-      ],
-      "rilevato_il": "2026-10-21T12:00:00Z",
       "tipo": "generale"
     }
   ]
