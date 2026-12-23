@@ -1,7 +1,22 @@
 {
-  "dal": "2026-10-22",
+  "dal": "2026-10-24",
   "fonte": "https://www.ordineavvocatipotenza.it",
   "notizie": [
+    {
+      "link": "https://www.ordineavvocatipotenza.it/cnf-scuola-superiore-della-magistratura-corsi-aperti",
+      "titolo": "CNF - SCUOLA SUPERIORE DELLA MAGISTRATURA CORSI APERTI",
+      "data": "2026-12-23",
+      "testo": null,
+      "allegati": [
+        {
+          "nome": "Circolare Corsi 2027.pdf",
+          "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Circolare%20Corsi%202027.pdf",
+          "dimensione": "332.99 KB"
+        }
+      ],
+      "rilevato_il": "2026-12-23T13:00:07Z",
+      "tipo": "generale"
+    },
     {
       "link": "https://www.ordineavvocatipotenza.it/ripristino-pagopa-pagamento-contributo-unificato",
       "titolo": "RIPRISTINO PAGOPA - PAGAMENTO CONTRIBUTO UNIFICATO",
