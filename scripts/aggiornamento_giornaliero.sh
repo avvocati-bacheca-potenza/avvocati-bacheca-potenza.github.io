@@ -6,7 +6,7 @@
 # Cosa fa:
 #   1. scarica le modifiche già fatte da GitHub (notizie e udienze aggiornate in automatico ogni ora);
 #   2. controlla il sito dell'Ordine (notizie e 64 pagine delle udienze);
-#   3. importa i documenti nuovi della cartella ~/Desktop/Sviluppo/Udienze non ancora pubblicati dall'Ordine;
+#   3. importa i documenti nuovi della cartella ~/Desktop/AI/Sviluppo/Udienze non ancora pubblicati dall'Ordine;
 #   4. se qualcosa è cambiato, lo pubblica sul sito (commit + push);
 #   5. controlla che il sito risponda e manda una notifica se qualcosa non va.
 # Il resoconto resta in ~/Library/Logs/OrdineAvvocatiPotenza.log

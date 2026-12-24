@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Importa nel sito i documenti di udienza che si trovano nella cartella locale
-~/Desktop/Sviluppo/Udienze e non sono ancora pubblicati sul sito dell'Ordine.
+~/Desktop/AI/Sviluppo/Udienze e non sono ancora pubblicati sul sito dell'Ordine.
 
 Per ogni file ricava il giorno di udienza (o il mese, per i documenti mensili) e il magistrato dal nome,
 controlla se in site/data/udienze.json c'è già un documento dello stesso magistrato nello stesso giorno
@@ -33,7 +33,7 @@ SITE = os.path.join(QUI, "..", "site")
 FILE_LOCALI = os.path.join(SITE, "data", "udienze_locali.json")
 FILE_SITO = os.path.join(SITE, "data", "udienze.json")
 CARTELLA_FILE = os.path.join(SITE, "udienze-locali")
-CARTELLA_DEFAULT = os.path.expanduser("~/Desktop/Sviluppo/Udienze")
+CARTELLA_DEFAULT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "Udienze")
 ESTENSIONI = (".pdf", ".doc", ".docx", ".odt", ".rtf")
 
 # Cognome nel nome del file -> (categoria, ufficio, magistrato come sul sito)

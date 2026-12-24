@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pubblica come eventi di «Formazione» le locandine nuove della cartella ~/Desktop/Sviluppo/Media.
+"""Pubblica come eventi di «Formazione» le locandine nuove della cartella ~/Desktop/AI/Sviluppo/Media.
 
 Per ogni immagine (o PDF) non ancora gestita: ne legge il testo con il riconoscimento testo di macOS
 (scripts/ocr_locandina.swift), ricava titolo, data, ora, luogo e accreditamento e aggiunge l'evento a
@@ -31,7 +31,7 @@ from aggiorna_udienze import MESI, data_valida  # noqa: E402
 SITE = os.path.join(QUI, "..", "site")
 FILE_ANNUNCI = os.path.join(SITE, "data", "annunci.json")
 REGISTRO = os.path.join(QUI, "media_gestiti.json")
-CARTELLA_DEFAULT = os.path.expanduser("~/Desktop/Sviluppo/Media")
+CARTELLA_DEFAULT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "Media")
 ESTENSIONI = (".jpg", ".jpeg", ".png", ".pdf", ".heic")
 OCR_SORGENTE = os.path.join(QUI, "ocr_locandina.swift")
 OCR_BINARIO = os.path.expanduser("~/Library/Caches/OrdineAvvocatiPotenza/ocr_locandina")
