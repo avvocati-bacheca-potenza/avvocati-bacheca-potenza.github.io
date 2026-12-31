@@ -82,6 +82,17 @@
    "rilevato_il": "2026-12-30T10:30:00Z"
   },
   {
+   "data": "2027-01-08",
+   "categoria": "penale",
+   "ufficio": "Tribunale",
+   "magistrato": "Dott. Di Iesu",
+   "titolo": "Comunicazione fasce orarie - Udienza 8 Gennaio 2027 dr. Michele Di Iesu",
+   "url": "https://www.ordineavvocatipotenza.it/sites/default/files/Comunicazione%20fasce%20orarie%20-%20Udienza%208%20Gennaio%202027%20dr.%20Michele%20Di%20Iesu.pdf",
+   "dimensione": "105.02 KB",
+   "pagina": "/trattazione-udienze/tribunale/sezione-penale/dott-di-iesu",
+   "rilevato_il": "2026-12-31T08:22:31Z"
+  },
+  {
    "data": "2027-01-11",
    "categoria": "penale",
    "ufficio": "Tribunale",
@@ -181,5 +192,5 @@
    "rilevato_il": "2026-12-23T11:34:21Z"
   }
  ],
- "aggiornato_il": "2026-12-30T10:30:00Z"
+ "aggiornato_il": "2026-12-31T08:22:31Z"
 }
